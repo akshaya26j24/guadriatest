@@ -1,18 +1,25 @@
 import 'package:flutter/material.dart';
 
 abstract final class AppTheme {
-  static const seed = Color(0xFF0F5E63);
+  static const Color primaryBlue = Color(0xFF1565C0);
+  static const Color accentSky = Color(0xFF0288D1);
+  static const Color lightSurface = Color(0xFFF3F7FD);
+  static const Color darkSurface = Color(0xFF0B1220);
+  static const Color darkCard = Color(0xFF131D30);
 
   static ThemeData get light => ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: seed,
+          seedColor: primaryBlue,
+          primary: primaryBlue,
+          secondary: accentSky,
           brightness: Brightness.light,
         ),
-        scaffoldBackgroundColor: const Color(0xFFF4F7F8),
+        scaffoldBackgroundColor: lightSurface,
         appBarTheme: const AppBarTheme(
           centerTitle: false,
-          backgroundColor: Color(0xFFF4F7F8),
+          backgroundColor: lightSurface,
+          foregroundColor: Color(0xFF0D2137),
           elevation: 0,
           scrolledUnderElevation: 0.5,
         ),
@@ -21,7 +28,27 @@ abstract final class AppTheme {
           color: Colors.white,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(20),
-            side: BorderSide(color: Colors.black.withValues(alpha: 0.06)),
+            side: const BorderSide(color: Color(0xFFDCE8F8)),
+          ),
+        ),
+        navigationBarTheme: NavigationBarThemeData(
+          backgroundColor: Colors.white,
+          indicatorColor: const Color(0xFFD8E9FD),
+          labelTextStyle: WidgetStateProperty.resolveWith((states) {
+            final selected = states.contains(WidgetState.selected);
+            return TextStyle(
+              fontSize: 12,
+              fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+              color: selected ? primaryBlue : const Color(0xFF566B85),
+            );
+          }),
+        ),
+        filledButtonTheme: FilledButtonThemeData(
+          style: FilledButton.styleFrom(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14),
+            ),
+            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
           ),
         ),
       );
@@ -29,22 +56,34 @@ abstract final class AppTheme {
   static ThemeData get dark => ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: seed,
+          seedColor: primaryBlue,
+          secondary: accentSky,
           brightness: Brightness.dark,
         ),
-        scaffoldBackgroundColor: const Color(0xFF0E1416),
+        scaffoldBackgroundColor: darkSurface,
         appBarTheme: const AppBarTheme(
           centerTitle: false,
-          backgroundColor: Color(0xFF0E1416),
+          backgroundColor: darkSurface,
           elevation: 0,
           scrolledUnderElevation: 0.5,
         ),
         cardTheme: CardThemeData(
           elevation: 0,
-          color: const Color(0xFF172023),
+          color: darkCard,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(20),
             side: BorderSide(color: Colors.white.withValues(alpha: 0.08)),
+          ),
+        ),
+        navigationBarTheme: const NavigationBarThemeData(
+          backgroundColor: Color(0xFF0F182A),
+        ),
+        filledButtonTheme: FilledButtonThemeData(
+          style: FilledButton.styleFrom(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14),
+            ),
+            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
           ),
         ),
       );
