@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0c2291f] - 2026-12-31 12:21:11 IST
+
+- **Progression**: `7573ed1` --> `165ffa5` --> `0c2291f`
+- **Old Commit Hash**: `7573ed1`
+- **New Commit Hash**: `0c2291f`
+- **Timestamp (IST)**: `2026-12-31 12:21:11 IST`
+- **Commit Message**: `feat(nav): add 5-tab bottom navigation for Home, Learn, Assessment, Checklist and Profile`
+
+### Progression Summary
+Updated `GuardiaApp` bottom navigation bar to 5 destinations: Home, Learn, Assessment, Checklist, and Profile.
+Added `ProfileScreen` (`lib/screens/profile_screen.dart`) showing user details, offline-first storage note, app version, and sign-out action.
+Rewired `DashboardScreen` quick-navigation callbacks to point to the updated Learn (1), Assessment (2), and Checklist (3) tab indices.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [7573ed1] - 2026-12-31 12:18:04 IST
 
 - **Progression**: `ce88798` --> `3cf47b7` --> `7573ed1`
