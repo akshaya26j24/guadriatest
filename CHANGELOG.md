@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3e418a9] - 2026-12-31 12:08:20 IST
+
+- **Progression**: `86db0be` --> `bc41f26` --> `3e418a9`
+- **Old Commit Hash**: `86db0be`
+- **New Commit Hash**: `3e418a9`
+- **Timestamp (IST)**: `2026-12-31 12:08:20 IST`
+- **Commit Message**: `feat(auth): add login screen with password toggle and reset dialog`
+
+### Progression Summary
+Added `LoginScreen` styled with GUARDIA's modern blue-and-white card layout and responsive `ConstrainedBox`.
+Implemented email and password fields with form validation, show/hide password toggle, and loading indicator on the Login button.
+Added a Forgot Password dialog allowing users to enter an email address for password reset instructions (offline demo notice).
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [86db0be] - 2026-12-31 12:05:21 IST
 
 - **Progression**: `37cc4b9` --> `b6121b4` --> `86db0be`
