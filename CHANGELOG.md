@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [eeedcca] - 2026-12-31 13:09:42 IST
+
+- **Progression**: `0943d46` --> `781ed41` --> `eeedcca`
+- **Old Commit Hash**: `0943d46`
+- **New Commit Hash**: `eeedcca`
+- **Timestamp (IST)**: `2026-12-31 13:09:42 IST`
+- **Commit Message**: `feat(assessment): add results screen with safety levels and suggestions`
+
+### Progression Summary
+Added `AssessmentResultsScreen` (`lib/screens/assessment_results_screen.dart`) to calculate and display percentage scores.
+Mapped scores to color-coded safety levels: Strong (80%+), Moderate (50–79%), and Needs Attention (<50%).
+Added tailored actionable suggestions plus buttons to open the checklist or retake the assessment.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [0943d46] - 2026-12-31 13:08:32 IST
 
 - **Progression**: `b90e889` --> `05b26df` --> `0943d46`
