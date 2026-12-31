@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [bd3d3f2] - 2026-12-31 12:23:20 IST
+
+- **Progression**: `0c2291f` --> `4ac930d` --> `bd3d3f2`
+- **Old Commit Hash**: `0c2291f`
+- **New Commit Hash**: `bd3d3f2`
+- **Timestamp (IST)**: `2026-12-31 12:23:20 IST`
+- **Commit Message**: `feat(learn): display online safety awareness topics in simple English`
+
+### Progression Summary
+Built out `GuideScreen` (`lib/screens/guide_screen.dart`) with plain-English online safety awareness cards.
+Added expandable topics covering Strong Passwords & 2FA, Scams & Phishing, Privacy, Devices & Safe Wi-Fi, and Online Rights.
+Each topic includes bulleted key takeaways and a concrete real-world example inside a clean blue-and-white card layout.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [0c2291f] - 2026-12-31 12:21:11 IST
 
 - **Progression**: `7573ed1` --> `165ffa5` --> `0c2291f`
