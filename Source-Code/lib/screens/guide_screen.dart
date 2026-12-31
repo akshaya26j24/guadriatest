@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 class GuideScreen extends StatelessWidget {
   const GuideScreen({super.key});
@@ -6,8 +6,16 @@ class GuideScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Water guide')),
-      body: const Center(child: Text('Harvesting tips')),
+      appBar: AppBar(title: const Text('Rights & Guide')),
+      body: const Center(
+        child: Padding(
+          padding: EdgeInsets.all(24),
+          child: Text(
+            'Plain-language rights, examples, and practical guidance coming next.',
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ),
     );
   }
 }
