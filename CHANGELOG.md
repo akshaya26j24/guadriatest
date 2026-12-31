@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2cc4cc8] - 2026-12-31 12:46:50 IST
+
+- **Progression**: `41aac50` --> `1612761` --> `2cc4cc8`
+- **Old Commit Hash**: `41aac50`
+- **New Commit Hash**: `2cc4cc8`
+- **Timestamp (IST)**: `2026-12-31 12:46:50 IST`
+- **Commit Message**: `feat(learn): add privacy protection guidance screen`
+
+### Progression Summary
+Added `PrivacyProtectionScreen` (`lib/screens/privacy_protection_screen.dart`) explaining personal information protection in plain English.
+Highlighted sensitive details to keep private (identity/finance, location/routine, private photos).
+Provided practical steps for social privacy settings, app permissions, tracking reduction, and removing unused accounts.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [41aac50] - 2026-12-31 12:26:48 IST
 
 - **Progression**: `ceb5d72` --> `e296f34` --> `41aac50`
