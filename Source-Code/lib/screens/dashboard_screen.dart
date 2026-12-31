@@ -6,11 +6,23 @@ class DashboardScreen extends StatefulWidget {
     required this.onStartChecklist,
     required this.onOpenFollowUp,
     required this.onOpenGuide,
+    this.userName = 'there',
+    this.scorePercent = 0,
+    this.doneCount = 0,
+    this.needsWorkCount = 0,
+    this.missingCount = 0,
+    this.totalCount = 15,
   });
 
   final VoidCallback onStartChecklist;
   final VoidCallback onOpenFollowUp;
   final VoidCallback onOpenGuide;
+  final String userName;
+  final int scorePercent;
+  final int doneCount;
+  final int needsWorkCount;
+  final int missingCount;
+  final int totalCount;
 
   @override
   State<DashboardScreen> createState() => _DashboardScreenState();
@@ -33,6 +45,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colors = theme.colorScheme;
+    final progress = (widget.scorePercent / 100).clamp(0.0, 1.0);
 
     return SafeArea(
       child: LayoutBuilder(
@@ -52,22 +65,28 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 ),
                 children: [
                   _buildHeader(theme, colors),
-                  const SizedBox(height: 22),
+                  const SizedBox(height: 18),
                   _AnimatedSection(
                     visible: _entered,
                     delayMs: 0,
-                    child: _buildHeroCard(colors, isWide),
+                    child: _buildWelcomeHero(colors, progress, isWide),
                   ),
-                  const SizedBox(height: 20),
+                  const SizedBox(height: 18),
                   _AnimatedSection(
                     visible: _entered,
-                    delayMs: 80,
-                    child: _buildQuickActions(theme, colors, isWide),
+                    delayMs: 70,
+                    child: _buildSafetyOverview(theme, colors, isWide),
                   ),
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 18),
                   _AnimatedSection(
                     visible: _entered,
-                    delayMs: 160,
+                    delayMs: 130,
+                    child: _buildQuickNavigation(theme, colors, isWide),
+                  ),
+                  const SizedBox(height: 22),
+                  _AnimatedSection(
+                    visible: _entered,
+                    delayMs: 190,
                     child: _buildSafetyAreasSection(theme, colors, isWide),
                   ),
                 ],
@@ -115,7 +134,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 ),
               ),
               Text(
-                'Online Safety Checklist',
+                'Welcome back, ${widget.userName}',
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: colors.onSurfaceVariant,
                 ),
@@ -132,7 +151,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
     );
   }
 
-  Widget _buildHeroCard(ColorScheme colors, bool isWide) {
+  Widget _buildWelcomeHero(ColorScheme colors, double progress, bool isWide) {
     return Container(
       padding: EdgeInsets.all(isWide ? 28 : 22),
       decoration: BoxDecoration(
@@ -162,7 +181,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   borderRadius: BorderRadius.circular(999),
                 ),
                 child: const Text(
-                  'READY FOR A CHECKUP?',
+                  'SAFETY READINESS',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 11,
@@ -171,24 +190,43 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   ),
                 ),
               ),
+              const Spacer(),
+              Text(
+                '${widget.scorePercent}%',
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 28,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
             ],
+          ),
+          const SizedBox(height: 12),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(999),
+            child: LinearProgressIndicator(
+              value: progress,
+              minHeight: 10,
+              backgroundColor: Colors.white.withValues(alpha: 0.22),
+              valueColor: const AlwaysStoppedAnimation<Color>(Colors.white),
+            ),
           ),
           const SizedBox(height: 14),
           Text(
             'Check your online safety and know your rights',
             style: TextStyle(
               color: Colors.white,
-              fontSize: isWide ? 26 : 22,
+              fontSize: isWide ? 24 : 20,
               fontWeight: FontWeight.w800,
               height: 1.2,
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 8),
           const Text(
-            'Complete a plain-language checklist to spot gaps, understand key steps, and save a prioritized follow-up plan.',
-            style: TextStyle(color: Colors.white, fontSize: 14, height: 1.45),
+            'Complete your structured checklist to spot missing actions and build a prioritized follow-up plan.',
+            style: TextStyle(color: Colors.white, fontSize: 14, height: 1.4),
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 18),
           Wrap(
             spacing: 12,
             runSpacing: 10,
@@ -222,7 +260,59 @@ class _DashboardScreenState extends State<DashboardScreen> {
     );
   }
 
-  Widget _buildQuickActions(ThemeData theme, ColorScheme colors, bool isWide) {
+  Widget _buildSafetyOverview(ThemeData theme, ColorScheme colors, bool isWide) {
+    final metrics = [
+      ('Done', widget.doneCount, Icons.check_circle_rounded, const Color(0xFF2E7D32)),
+      ('Needs Work', widget.needsWorkCount, Icons.build_circle_rounded, const Color(0xFFED6C02)),
+      ('Missing', widget.missingCount, Icons.warning_rounded, const Color(0xFFC62828)),
+    ];
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          'Safety Overview',
+          style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800),
+        ),
+        const SizedBox(height: 10),
+        Row(
+          children: [
+            for (var i = 0; i < metrics.length; i++) ...[
+              if (i > 0) const SizedBox(width: 10),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 10),
+                    child: Column(
+                      children: [
+                        Icon(metrics[i].$3, color: metrics[i].$4, size: 22),
+                        const SizedBox(height: 6),
+                        Text(
+                          '${metrics[i].$2}',
+                          style: theme.textTheme.titleLarge?.copyWith(
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          metrics[i].$1,
+                          style: theme.textTheme.bodySmall?.copyWith(
+                            color: colors.onSurfaceVariant,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ],
+    );
+  }
+
+  Widget _buildQuickNavigation(ThemeData theme, ColorScheme colors, bool isWide) {
     final cards = [
       _QuickActionCard(
         icon: Icons.flag_rounded,
@@ -279,9 +369,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
       children: [
         Text(
           'Safety Areas Covered',
-          style: theme.textTheme.titleMedium?.copyWith(
-            fontWeight: FontWeight.w800,
-          ),
+          style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800),
         ),
         const SizedBox(height: 12),
         GridView.builder(
