@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a18fa0a] - 2026-12-31 13:21:55 IST
+
+- **Progression**: `20dd465` --> `65d3fc2` --> `a18fa0a`
+- **Old Commit Hash**: `20dd465`
+- **New Commit Hash**: `a18fa0a`
+- **Timestamp (IST)**: `2026-12-31 13:21:55 IST`
+- **Commit Message**: `feat(profile): show user details, checklist progress and assessment history`
+
+### Progression Summary
+Upgraded `ProfileScreen` (`lib/screens/profile_screen.dart`) to load real local progress via `StorageService`.
+Added a live checklist progress bar showing completed checklist items and follow-up actions.
+Added an Assessment History section listing saved percentage scores and dates, plus a refresh action.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [20dd465] - 2026-12-31 13:17:44 IST
 
 - **Progression**: `3051143` --> `2e0b558` --> `20dd465`
