@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [1261cc3] - 2026-12-31 13:12:40 IST
+
+- **Progression**: `b7a755b` --> `6047547` --> `1261cc3`
+- **Old Commit Hash**: `b7a755b`
+- **New Commit Hash**: `1261cc3`
+- **Timestamp (IST)**: `2026-12-31 13:12:40 IST`
+- **Commit Message**: `feat(followup): generate prioritized High, Medium and Low safety actions`
+
+### Progression Summary
+Implemented `FollowUpScreen` (`lib/screens/followup_screen.dart`) powered by `RiskAnalyzer`.
+Added priority filter chips (`All`, `High`, `Medium`, `Low`) and color-coded severity badges for each missing safety action.
+Added persistent completion checkboxes backed by `shared_preferences` (`guardia_followup_done_v1`) and a refresh button.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [b7a755b] - 2026-12-31 13:10:57 IST
 
 - **Progression**: `eeedcca` --> `9d17561` --> `b7a755b`
