@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [dd9e31b] - 2026-12-31 12:11:52 IST
+
+- **Progression**: `3e418a9` --> `54e73a7` --> `dd9e31b`
+- **Old Commit Hash**: `3e418a9`
+- **New Commit Hash**: `dd9e31b`
+- **Timestamp (IST)**: `2026-12-31 12:11:52 IST`
+- **Commit Message**: `feat(auth): add registration screen with password confirmation`
+
+### Progression Summary
+Added `RegisterScreen` styled with GUARDIA's modern blue-and-white card UI and responsive centered layout.
+Included full name, email, password, and confirm password fields with validation (including matching password check).
+Added show/hide password toggles on both password fields, a loading indicator on submit, and an optional back-to-login link.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [3e418a9] - 2026-12-31 12:08:20 IST
 
 - **Progression**: `86db0be` --> `bc41f26` --> `3e418a9`
