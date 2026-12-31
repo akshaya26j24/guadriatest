@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [41aac50] - 2026-12-31 12:26:48 IST
+
+- **Progression**: `ceb5d72` --> `e296f34` --> `41aac50`
+- **Old Commit Hash**: `ceb5d72`
+- **New Commit Hash**: `41aac50`
+- **Timestamp (IST)**: `2026-12-31 12:26:48 IST`
+- **Commit Message**: `feat(learn): add phishing awareness screen with examples and prevention`
+
+### Progression Summary
+Added `PhishingAwarenessScreen` (`lib/screens/phishing_awareness_screen.dart`) explaining phishing in simple English.
+Included suspicious link examples, common fake message scenarios (bank alerts, parcel scams, prize offers), and practical prevention steps.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [ceb5d72] - 2026-12-31 12:24:30 IST
 
 - **Progression**: `bd3d3f2` --> `b755e78` --> `ceb5d72`
