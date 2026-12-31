@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ceb5d72] - 2026-12-31 12:24:30 IST
+
+- **Progression**: `bd3d3f2` --> `b755e78` --> `ceb5d72`
+- **Old Commit Hash**: `bd3d3f2`
+- **New Commit Hash**: `ceb5d72`
+- **Timestamp (IST)**: `2026-12-31 12:24:30 IST`
+- **Commit Message**: `feat(security): add password strength checker, guidelines and examples`
+
+### Progression Summary
+Added `PasswordSecurityScreen` (`lib/screens/password_security_screen.dart`) with an offline local password strength checker and visual meter.
+Listed strong password guidelines covering length, character variety, unique logins, password managers, and 2FA.
+Included side-by-side Weak vs. Strong password examples with plain-English explanations.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [bd3d3f2] - 2026-12-31 12:23:20 IST
 
 - **Progression**: `0c2291f` --> `4ac930d` --> `bd3d3f2`
