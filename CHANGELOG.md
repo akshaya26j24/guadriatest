@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [43c37b0] - 2026-12-31 13:56:56 IST
+
+- **Progression**: `9f11edb` --> `ddcbf7f` --> `43c37b0`
+- **Old Commit Hash**: `9f11edb`
+- **New Commit Hash**: `43c37b0`
+- **Timestamp (IST)**: `2026-12-31 13:56:56 IST`
+- **Commit Message**: `fix(android): remove unsupported kotlin block and add proguard-rules.pro`
+
+### Progression Summary
+Removed the unsupported `kotlin { compilerOptions { ... } }` block from `Source-Code/android/app/build.gradle.kts` to resolve Gradle script compilation errors.
+Added `Source-Code/android/app/proguard-rules.pro` so `:app:minifyReleaseWithR8` succeeds without a missing-file error.
+Note: Full APK build from `C:\Users\J Akshaya\...` hit a Windows Gradle space-in-path bug; build via `subst G:` to generate `app-release.apk`.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [9f11edb] - 2026-12-31 13:35:08 IST
 
 - **Progression**: `bb29bb6` --> `c4eb90d` --> `9f11edb`
