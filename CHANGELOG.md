@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b7a755b] - 2026-12-31 13:10:57 IST
+
+- **Progression**: `eeedcca` --> `9d17561` --> `b7a755b`
+- **Old Commit Hash**: `eeedcca`
+- **New Commit Hash**: `b7a755b`
+- **Timestamp (IST)**: `2026-12-31 13:10:57 IST`
+- **Commit Message**: `feat(risk): add risk analyzer to identify missing safety actions`
+
+### Progression Summary
+Added `RiskAnalyzer` and `IdentifiedRisk` (`lib/utils/risk_analyzer.dart`) to surface missing safety actions.
+Maps unchecked checklist items to High, Medium, and Low severity risks with plain-English reasons and recommended actions.
+Supports combining checklist gaps with assessment scores below 60% to add a prioritized review task.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [eeedcca] - 2026-12-31 13:09:42 IST
 
 - **Progression**: `0943d46` --> `781ed41` --> `eeedcca`
