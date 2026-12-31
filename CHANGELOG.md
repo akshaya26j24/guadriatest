@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [37cc4b9] - 2026-12-31 11:40:54 IST
+
+- **Progression**: `a95a8d8` --> `37cc4b9`
+- **Old Commit Hash**: `a95a8d8`
+- **New Commit Hash**: `37cc4b9`
+- **Timestamp (IST)**: `2026-12-31 11:40:54 IST`
+- **Commit Message**: `feat(init): create Guardia app with com.guardia.onlinesafety`
+
+### Progression Summary
+Added `IMPLEMENTATION_PLAN.md` defining the GUARDIA offline-first architecture, 4-tab navigation, and M1-M6 milestones.
+Renamed the Flutter package to `guardia` (`sdk: ^3.9.2`, standard `flutter/material.dart`) and set Android `applicationId`/`namespace` to `com.guardia.onlinesafety` with `MainActivity.kt` moved accordingly.
+Updated app titles/manifests for Android and web to Guardia and built the Material 3 light/dark `AppTheme`, `GuardiaApp` shell, `DashboardScreen`, placeholder tabs, and updated `widget_test.dart`.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Two untracked log files exist in `setup/keylogger/Windows/logs/` (`2026-12-31__10-47-39.log` and `2026-12-31__11-00-19.log`).
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
