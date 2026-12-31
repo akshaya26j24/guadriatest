@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [20dd465] - 2026-12-31 13:17:44 IST
+
+- **Progression**: `3051143` --> `2e0b558` --> `20dd465`
+- **Old Commit Hash**: `3051143`
+- **New Commit Hash**: `20dd465`
+- **Timestamp (IST)**: `2026-12-31 13:17:44 IST`
+- **Commit Message**: `feat(search): implement search for topics, threats and learning resources`
+
+### Progression Summary
+Added `SearchScreen` (`lib/screens/search_screen.dart`) providing instant client-side search across online safety topics, threats, and learning resources.
+Added type filter chips (`All`, `Topic`, `Threat`, `Resource`), a clear-query button, and an empty-state card.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [3051143] - 2026-12-31 13:16:00 IST
 
 - **Progression**: `7040382` --> `6f38bec` --> `3051143`
