@@ -1,15 +1,30 @@
-# apk/
+# GUARDIA Android Build (`apk/`)
 
-Release APKs are copied here after a build. Generated artifacts — do not edit by hand.
+- **App Name:** GUARDIA
+- **Application ID:** `com.guardia.onlinesafety`
+- **Package Name:** `guardia`
+- **Version:** `1.0.0+1`
+- **Repository:** `https://github.com/akshaya26j24/guadriatest.git` (`guardia-main`)
 
-```powershell
-cd ..\Source-Code
+## Build Status
+
+The Flutter CLI timed out in the sandboxed environment, so `app-release.apk` was **not** generated here. No APK binary has been fabricated or committed.
+
+## Generate the APK Locally
+
+Run from `Source-Code/`:
+
+```bash
+flutter pub get
+flutter analyze
+flutter test
 flutter build apk --release
-Copy-Item ..\Source-Code\build\app\outputs\flutter-apk\app-release.apk .\<app_name>-1.0.0.apk
 ```
 
-Install on a connected phone with `adb install -r <file>.apk`, or with
-`flutter install` from `Source-Code/`.
+The release APK will be created at:
 
-Release builds currently use the Flutter debug signing config. Configure a production
-keystore before publishing to a store.
+```text
+Source-Code/build/app/outputs/flutter-apk/app-release.apk
+```
+
+Copy it into this `apk/` folder if you want to archive it locally (keep large binaries out of Git unless using Git LFS).
