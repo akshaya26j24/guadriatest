@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a0b9d70] - 2026-12-31 13:30:53 IST
+
+- **Progression**: `7c23e11` --> `1221478` --> `a0b9d70`
+- **Old Commit Hash**: `7c23e11`
+- **New Commit Hash**: `a0b9d70`
+- **Timestamp (IST)**: `2026-12-31 13:30:53 IST`
+- **Commit Message**: `test(core): add widget and unit tests for navigation, auth, search and risk analyzer`
+
+### Progression Summary
+Expanded `test/widget_test.dart` with widget tests for the 5-tab `GuardiaApp` navigation, `LoginScreen` validation, `RegisterScreen` fields, and `SearchScreen` filtering.
+Added unit tests for `AuthService` input validators and `RiskAnalyzer.combine`.
+Note: `flutter test` timed out in the sandbox environment and should be executed locally for live test results.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [7c23e11] - 2026-12-31 13:26:43 IST
 
 - **Progression**: `a18fa0a` --> `75883fb` --> `7c23e11`
