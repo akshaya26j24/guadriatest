@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9f11edb] - 2026-12-31 13:35:08 IST
+
+- **Progression**: `bb29bb6` --> `c4eb90d` --> `9f11edb`
+- **Old Commit Hash**: `bb29bb6`
+- **New Commit Hash**: `9f11edb`
+- **Timestamp (IST)**: `2026-12-31 13:35:08 IST`
+- **Commit Message**: `chore(release): document Android APK build and final verification steps`
+
+### Progression Summary
+Updated `apk/README.md` with GUARDIA (`com.guardia.onlinesafety`) release build instructions and honest build status.
+Verified the complete Git history and two-commit progression workflow across all implemented prompts.
+Note: `flutter build apk --release` timed out in the sandbox environment, so the APK must be built locally from `Source-Code/`.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [bb29bb6] - 2026-12-31 13:32:12 IST
 
 - **Progression**: `a0b9d70` --> `31cbd79` --> `bb29bb6`
