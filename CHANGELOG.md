@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b90e889] - 2026-12-31 13:07:23 IST
+
+- **Progression**: `2cc4cc8` --> `55402df` --> `b90e889`
+- **Old Commit Hash**: `2cc4cc8`
+- **New Commit Hash**: `b90e889`
+- **Timestamp (IST)**: `2026-12-31 13:07:23 IST`
+- **Commit Message**: `feat(checklist): add interactive safety checklist with category filters and persistence`
+
+### Progression Summary
+Implemented `ChecklistScreen` (`lib/screens/checklist_screen.dart`) with 12 interactive safety items across Passwords, Privacy, Accounts, and Device Security.
+Added category filter chips (`All`, `Passwords`, `Privacy`, `Accounts`, `Device Security`) and a live progress bar.
+Saved checked state offline using `shared_preferences` (`guardia_interactive_checklist_v1`).
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [2cc4cc8] - 2026-12-31 12:46:50 IST
 
 - **Progression**: `41aac50` --> `1612761` --> `2cc4cc8`
