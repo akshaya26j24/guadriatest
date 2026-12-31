@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3051143] - 2026-12-31 13:16:00 IST
+
+- **Progression**: `7040382` --> `6f38bec` --> `3051143`
+- **Old Commit Hash**: `7040382`
+- **New Commit Hash**: `3051143`
+- **Timestamp (IST)**: `2026-12-31 13:16:00 IST`
+- **Commit Message**: `feat(learn): add safety tips, threats and learning resources screen`
+
+### Progression Summary
+Added `SafetyTipsScreen` (`lib/screens/safety_tips_screen.dart`) displaying everyday online safety tips.
+Included a clear overview of common online threats (phishing, malware, impersonation, unsecured Wi-Fi).
+Added curated trusted learning and reporting resources including Cybercrime Reporting (1930) and Google Safety Center.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [7040382] - 2026-12-31 13:13:53 IST
 
 - **Progression**: `1261cc3` --> `749c3a1` --> `7040382`
