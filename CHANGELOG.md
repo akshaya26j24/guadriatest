@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7573ed1] - 2026-12-31 12:18:04 IST
+
+- **Progression**: `ce88798` --> `3cf47b7` --> `7573ed1`
+- **Old Commit Hash**: `ce88798`
+- **New Commit Hash**: `7573ed1`
+- **Timestamp (IST)**: `2026-12-31 12:18:04 IST`
+- **Commit Message**: `feat(home): add welcome message, safety overview and progress bar`
+
+### Progression Summary
+Enhanced `DashboardScreen` with a personalized welcome message (`Welcome back, <userName>`) in the header.
+Added a live safety readiness percentage and `LinearProgressIndicator` inside the hero card.
+Added a 3-card Safety Overview row showing Done, Needs Work, and Missing item counts alongside quick navigation cards and the 5-area grid.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [ce88798] - 2026-12-31 12:15:17 IST
 
 - **Progression**: `dd9e31b` --> `d6d8938` --> `ce88798`
