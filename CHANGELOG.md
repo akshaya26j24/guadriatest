@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ce88798] - 2026-12-31 12:15:17 IST
+
+- **Progression**: `dd9e31b` --> `d6d8938` --> `ce88798`
+- **Old Commit Hash**: `dd9e31b`
+- **New Commit Hash**: `ce88798`
+- **Timestamp (IST)**: `2026-12-31 12:15:17 IST`
+- **Commit Message**: `feat(auth): add local auth service, validation, logout and auth gate`
+
+### Progression Summary
+Added `AuthService` (`lib/services/auth_service.dart`) providing offline-first registration, login, logout, session restore, and input validation via `shared_preferences`.
+Implemented `AuthUser` and `AuthResult` models for clean success/error handling on duplicate emails, unknown users, and wrong passwords.
+Added `AuthGate` (`lib/screens/auth_gate.dart`) to restore the active session, route between login/registration, and pass a logout callback to the app shell.
+Screenshot status: screenshot not captured (Flutter CLI timed out in sandbox; Chrome capture not run).
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read and were not staged or committed.
+Python is unavailable in this environment, so this changelog entry was updated directly following the repository progression format.
+
+---
+
 ## [dd9e31b] - 2026-12-31 12:11:52 IST
 
 - **Progression**: `3e418a9` --> `54e73a7` --> `dd9e31b`
